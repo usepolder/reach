@@ -1,6 +1,6 @@
 {
   "name": "@usepolder/reach",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "description": "One number for design system adoption. Scan any React repo and get its Reach score.",
   "license": "Apache-2.0",
   "author": "Polder HQ",
@@ -44,7 +44,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@usepolder/core": "^1.0.0",
+    "@usepolder/core": "^1.1.0",
     "picocolors": "^1.1.0"
   }
 }

@@ -53,7 +53,7 @@ polder-reach [dir] [--library <pkg>] [--json]
 
 - `dir` defaults to the current directory.
 - `--library` overrides (or replaces) the config's `component_library`.
-- `--json` prints the versioned JSON report (`schemaVersion`, score, counts, leaks with file/line, per-file breakdown).
+- `--json` prints the versioned JSON report (`schemaVersion`, score, counts, `usage` per design system component, leaks with file/line, per-file breakdown).
 - Exits 1 when `reach.fail_under` is set and the score is below it; 2 on usage errors.
 
 ## GitHub Action and badge
