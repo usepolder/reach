@@ -8,7 +8,7 @@ What it does:
 - **imports:** per-file import maps (named, renamed, default, namespace bindings).
 - **instances:** classifies every JSX opening element per the Reach denominator ruling (DS instance, other component, styled host, unstyled host; fragments excluded).
 - **leaks:** regex-based hex color and hardcoded px detection with file/line locations.
-- **report:** the versioned JSON report (`schemaVersion: 1`). Treat its shape as an API: breaking changes bump the version.
+- **report:** the versioned JSON report (`schemaVersion: 2`). Treat its shape as an API: breaking changes bump the version.
 
 Most users want the CLI instead: [`@usepolder/reach`](https://www.npmjs.com/package/@usepolder/reach).
 
